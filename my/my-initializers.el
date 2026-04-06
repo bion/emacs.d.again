@@ -1,0 +1,11 @@
+(powerline-default-theme)
+(show-paren-mode t)
+(recentf-mode t)
+(winner-mode)
+(icomplete-mode)
+(ido-mode 1)
+(ido-everywhere 1)
+(ido-ubiquitous-mode 1)
+(smex-initialize)
+
+(provide 'my-initializers)

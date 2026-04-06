@@ -1,0 +1,17 @@
+(defun dired-sclang-preview-soundfile ()
+  (interactive)
+  (sclang-preview-soundfile (dired-get-filename)))
+
+(defun sclang-preview-soundfile (path)
+  (let ((command (concat "~sampleBuffer.value(\"" path "\")")))
+    (sclang-eval-string command)))
+
+(defun next-in-frame-window ()
+  (interactive)
+  (select-window (next-window)))
+
+(defun previous-in-frame-window ()
+  (interactive)
+  (select-window (previous-window)))
+
+(provide 'my-functions)

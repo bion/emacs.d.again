@@ -15,15 +15,14 @@
       column-number-mode t
       ido-max-directory-size 100000
       magit-completing-read 'ido-completing-read
-      font-lock-maximum-decoration t
-      sh-basic-offset 2
-      tab-width 2
-      )
+      font-lock-maximum-decoration t)
 
 (global-display-line-numbers-mode)
 
 (setq-default kill-read-only-ok t
-              indent-tabs-mode nil)
+              indent-tabs-mode nil
+              tab-width 2
+              sh-basic-offset 2)
 
 (fset 'yes-or-no-p 'y-or-n-p)
 (put 'narrow-to-region 'disabled nil)

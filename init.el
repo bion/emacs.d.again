@@ -53,20 +53,7 @@
                  my-settings
                  my-initializers
                  my-keybindings
+                 my-customizations
                  my-hooks))
 
 (setq exec-path (append exec-path '("/Applications/SuperCollider.app/Contents/MacOS/")))
-(custom-set-variables
- ;; custom-set-variables was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(package-vc-selected-packages
-   '((tramp-rpc :url "https://github.com/ArthurHeymans/emacs-tramp-rpc"
-                :lisp-dir "lisp"))))
-(custom-set-faces
- ;; custom-set-faces was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- )
